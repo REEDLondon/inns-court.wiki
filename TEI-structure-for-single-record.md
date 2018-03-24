@@ -1,15 +1,15 @@
-   <text ana="taxon:letter" type="record">
-      <body xml:lang="eng">
-         <head>[Document Name - human readable]
-            <date from-iso="YYYY" to-iso="YYYY">YYYY-YYYY</date>
-            <seg ana="taxon:RL1234" corresp="taxon:RLPIC1 pp. numbers">six number code</seg></head>
-         <div type="transcription">
-            <head> sheet or folio<supplied>supplied from text</supplied></head>
-            <pb n="number" type="sheet"/>
+`   <text ana="taxon:letter" type="record">`
+      `<body xml:lang="eng">`
+         `<head>[Document Name - human readable]`
+            `<date from-iso="YYYY" to-iso="YYYY">YYYY-YYYY</date>`
+            `<seg ana="taxon:RL1234" corresp="taxon:RLPIC1 pp. numbers">six number code</seg></head>`
+         `<div type="transcription">`
+            `<head> sheet or folio<supplied>supplied from text</supplied></head>`
+            `<pb n="number" type="sheet"/>`
 
-         </div>
-      </body>
-   </text>
+         `</div>`
+      `</body>`
+   `</text>`
 
 Where after <head> remove brackets and add the name of the document (in human-readable format)
 Where <date> includes either from-iso and to-iso for date range or when-iso when date is known (in machine readable format)
