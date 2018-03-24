@@ -1,5 +1,5 @@
-`   <text ana="taxon:letter" type="record">`
-      `<body xml:lang="eng">`
+`   <text ana="taxon:letter" type="record">`<br />
+      `<body xml:lang="eng">`<br />
          `<head>[Document Name - human readable]`
             `<date from-iso="YYYY" to-iso="YYYY">YYYY-YYYY</date>`
             `<seg ana="taxon:RL1234" corresp="taxon:RLPIC1 pp. numbers">six number code</seg></head>`
