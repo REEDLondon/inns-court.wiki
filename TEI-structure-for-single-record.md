@@ -10,7 +10,7 @@
       `</body>`<br />
    `</text>`
 
-Where after <head> remove brackets and add the name of the document (in human-readable format)
+Where after `<head> remove brackets and add the name of the document (in human-readable format)`
 Where <date> includes either from-iso and to-iso for date range or when-iso when date is known (in machine readable format)
 Where <seg ana=" .. includes the following:
 * RL1234 is replaced by unique document identifier from taxonomy
