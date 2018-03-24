@@ -1,14 +1,13 @@
 `   <text ana="taxon:letter" type="record">`<br />
       `<body xml:lang="eng">`<br />
-         `<head>[Document Name - human readable]`
-            `<date from-iso="YYYY" to-iso="YYYY">YYYY-YYYY</date>`
-            `<seg ana="taxon:RL1234" corresp="taxon:RLPIC1 pp. numbers">six number code</seg></head>`
-         `<div type="transcription">`
-            `<head> sheet or folio<supplied>supplied from text</supplied></head>`
-            `<pb n="number" type="sheet"/>`
-
-         `</div>`
-      `</body>`
+         `<head>[Document Name - human readable]`<br />
+            `<date from-iso="YYYY" to-iso="YYYY">YYYY-YYYY</date>`<br />
+            `<seg ana="taxon:RL1234" corresp="taxon:RLPIC1 pp. numbers">six number code</seg></head>`<br />
+         `<div type="transcription">`<br />
+            `<head> sheet or folio<supplied>supplied from text</supplied></head>`<br />
+            `<pb n="number" type="sheet"/>`<br />
+         `</div>`<br />
+      `</body>`<br />
    `</text>`
 
 Where after <head> remove brackets and add the name of the document (in human-readable format)
