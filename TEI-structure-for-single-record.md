@@ -10,15 +10,15 @@
       `</body>`<br />
    `</text>`
 
-Where after `<head>` remove brackets and add the name of the document (in human-readable format)
-Where `<date>` includes either from-iso and to-iso for date range or when-iso when date is known (in machine readable format)
-Where <seg ana=" ..> includes the following:
-* RL1234 is replaced by unique document identifier from taxonomy
-* RLPIC1 refers to the print volume ... in the first case of REED Inns of Court
-* p. or pp. includes the page number or page range on which the record or record set can be found in the print volume
-* "six number code" is replaced by the unique document identifier
-Where <div type="transcription"> is checked to confirm if this is a transcription or translation
-Where "sheet or folio" is checked to confirm that this is either a single-sheet or folio
-Where "supplied from text" is replaced by the headnote from the print volume
-Where `<pb n="number">` is the folio or sheet number from the print volume
-Where `<type>` is checked to confirm that this is a folio or sheet
+* Where after `<head>` remove brackets and add the name of the document (in human-readable format)
+* Where `<date>` includes either from-iso and to-iso for date range or when-iso when date is known (in machine readable format)
+* Where <seg ana=" ..> includes the following:
+** RL1234 is replaced by unique document identifier from taxonomy
+** RLPIC1 refers to the print volume ... in the first case of REED Inns of Court
+**  p. or pp. includes the page number or page range on which the record or record set can be found in the print volume
+**  "six number code" is replaced by the unique document identifier
+* Where <div type="transcription"> is checked to confirm if this is a transcription or translation
+* Where "sheet or folio" is checked to confirm that this is either a single-sheet or folio
+* Where "supplied from text" is replaced by the headnote from the print volume
+* Where `<pb n="number">` is the folio or sheet number from the print volume
+* Where `<type>` is checked to confirm that this is a folio or sheet
