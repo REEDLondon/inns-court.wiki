@@ -5,3 +5,5 @@ Cells in tables (e.g., items that are paid) reflect the rendering from the origi
 By default, cell alignment is left, therefore does not need to be tagged as left-aligned.
 If cell alignment is centered, then it should be tagged as `<cell rend="center">[text]</cell>`
 (the same applies at table level).
+
+For endnotes, we are tagging thus: `<ptr type="endnote" target="endnote:RLE12345"/>` where the endnote points to an xml:id in the endnote.xml file.
