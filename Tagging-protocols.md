@@ -6,4 +6,4 @@ By default, cell alignment is left, therefore does not need to be tagged as left
 If cell alignment is centered, then it should be tagged as `<cell rend="center">[text]</cell>`
 (the same applies at table level).
 
-For endnotes, we are tagging thus: `<ptr type="endnote" target="endnote:RLE12345"/>` where the endnote points to an xml:id in the endnote.xml file.
+For endnotes, we are tagging placeholder pointer thus: `<ptr type="endnote" target="endnote:RLE12345"/>` where the endnote points to an xml:id in the endnote.xml file. Once ingested into CWRC-Writer, we will add the notes directly to the record that includes the endnote.
