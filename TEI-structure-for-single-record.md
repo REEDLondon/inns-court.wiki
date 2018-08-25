@@ -2,11 +2,11 @@ This is the TEI structure for a single REED London record. There can be one or m
 Please contact Diane Jakacki, dkj004@bucknell.edu with questions. (dated: 03/24/2018)
 
 `   <text ana="taxon:letter" type="record">`<br />
-      `<body xml:lang="eng">`<br />
+      `<body>`<br />
          `<head>[Document Name - human readable]`<br />
             `<date from-iso="YYYY" to-iso="YYYY">YYYY-YYYY</date>`<br />
             `<seg ana="taxon:RL1234" corresp="taxon:RLPIC1 pp. numbers">six number code</seg></head>`<br />
-         `<div type="transcription">`<br />
+         `<div type="transcription"  xml:lang="eng">`<br /> (this should be the language in which the record is written - for transcriptions, the language occurs at the div level
             `<head> sheet or folio<supplied>supplied from text</supplied></head>`<br />
             `<pb n="number" type="sheet"/>`<br />
          `</div>`<br />
