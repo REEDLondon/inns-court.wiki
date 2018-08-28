@@ -1,11 +1,11 @@
 This is the TEI structure for a single REED London record. There can be one or more records in a TEI file; if so, this structure should be repeated as is. If there is a set of records from a single folio or sheet, then subsequent records within the set - or - there is a transcription and a translation, the further structured TEI should start at the `<div type=.."> ` point in the structure.
 Please contact Diane Jakacki, dkj004@bucknell.edu with questions. (dated: 03/24/2018)
 
-`   <text ana="taxon:letter" type="record" xml:id="RL1234" corresp="taxon:RLPIC1 pp. numbers">`<br />
+`   <text ana="taxon:[name_of_source]" type="record" xml:id="RL1234">`<br />
       `<body>`<br />
          `<head>[Document Name - human readable]`<br />
             `<date from-iso="YYYY" to-iso="YYYY">YYYY-YYYY</date></head> `<br />
-         `<div type="transcription"  xml:lang="eng">`<br /> (this should be the language in which the record is written - for transcriptions, the language occurs at the div level)<br />
+         `<div type="transcription"  xml:lang="en">`<br /> (this should be the language in which the record is written - for transcriptions, the language occurs at the div level. Always use two-letter language code)<br />
             `<head> sheet or folio<supplied>supplied from text</supplied></head>`<br />
             `<pb n="number" type="sheet"/>`<br />
          `</div>`<br />
@@ -14,7 +14,8 @@ Please contact Diane Jakacki, dkj004@bucknell.edu with questions. (dated: 03/24/
 
 * Where after `<head>` remove brackets and add the name of the document (in human-readable format)
 * Where `<date>` includes either from-iso and to-iso for date range or when-iso when date is known (in machine readable format)
-* Where `<seg ana=" ..>` includes the following:
+* Where `<text ana=" ..>` includes the following:
+* * [name_of_source] could be an Inn (grays_inn), correspondence (letter), etc.
 * * RL1234 is replaced by unique document identifier from taxonomy
 * * RLPIC1 refers to the print volume ... in the first case of REED Inns of Court
 * *  p. or pp. includes the page number or page range on which the record or record set can be found in the print volume
