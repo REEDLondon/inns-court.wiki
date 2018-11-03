@@ -26,5 +26,3 @@ Cells in tables where there is an uneven number of rows (e.g., three rows on one
 `</row>`<br />
 `</table>`
 
-## ENDNOTES:
-For endnotes, we are tagging placeholder pointer thus: `<ptr type="endnote" target="endnote:RLE12345"/>` where the endnote points to an xml:id in the endnote.xml file. Once ingested into CWRC-Writer, we will add the notes directly to the record that includes the endnote.
