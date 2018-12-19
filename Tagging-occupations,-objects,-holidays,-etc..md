@@ -9,3 +9,5 @@ For example:<br />
 This can also be cwrc:[entity] if it has already been created in the CWRC ontology).<br />
 For example:<br />
 `<name type="occupation" ana="cwrc:shopkeeper">shop keeper</name>`
+
+*** This needs to be corrected to reflect that the @ana is going to point to the CWRC occupation ontology
