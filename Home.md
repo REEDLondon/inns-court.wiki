@@ -1,1 +1,1 @@
-Welcome to the inns-court wiki!
+Welcome to the inns-court wiki! For information about the project - in particular TEI tagging protocols, see README file.
